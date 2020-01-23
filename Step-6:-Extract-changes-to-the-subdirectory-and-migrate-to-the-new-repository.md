@@ -2,7 +2,7 @@ Ok so this is where things start to heat up a bit. We currently should have 2 re
 
 Time to extract our changes that we made in the `foo` directory and put them in our new git repository.
 
-_Note: the following git command should be executed in your parent git repository since this has the history of all thee changes. We'll `popd` or `cd ..` to get back to our parent directory.
+_Note: the following git command should be executed in your parent git repository since this has the history of all thee changes. We'll `popd` or `cd ..` to get back to our parent directory._
 
 ```
 $ popd
