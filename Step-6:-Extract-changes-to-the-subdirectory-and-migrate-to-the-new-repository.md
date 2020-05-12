@@ -4,9 +4,9 @@ Time to extract our changes that we made in the `foo` directory and put them in 
 
 _Note: the following git command should be executed in your parent git repository since this has the history of all thee changes. We'll `popd` or `cd ..` to get back to our parent directory._
 
-```
+```shell
 $ popd
-~/git/submodule-poc <source directory>
+~/git/submodule-poc # <source directory>
 
 $ git subtree split --prefix=foo --branch=foo-only
 Created branch 'foo-only'
@@ -33,12 +33,12 @@ We used a `git subtree` command which allows us to inspect the history for a giv
 
 Now that we have a branch that contains the changes we want we're well on our way to setting up this `git submodule`. Let's get back into the submodule and really take this to the next level.
 
-```
+```shell
 $ pushd foo
-~/git/submodule-poc/foo ~/git/submodule-poc <target directory> <source directory>
+~/git/submodule-poc/foo ~/git/submodule-poc # <target directory> <source directory>
 
 $ popd
-~/git/submodule-poc <source directory>
+~/git/submodule-poc # <source directory>
 
 $ git rm -rf ./foo
 rm 'foo/empty.txt'
@@ -56,7 +56,7 @@ $ ls
 README.md	foo
 
 $ pushd foo
-~/git/submodule-poc/foo ~/git/submodule-poc <target directory> <source directory>
+~/git/submodule-poc/foo ~/git/submodule-poc # <target directory> <source directory>
 
 $ git pull ../ foo-only
 remote: Enumerating objects: 3, done.
