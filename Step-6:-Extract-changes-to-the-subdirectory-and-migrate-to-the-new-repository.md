@@ -26,7 +26,7 @@ Date:   Thu Jan 23 04:48:57 2020 -0500
 
 **Hold up... what did we just do?**
 
-We used a `git subtree` command which allows us to inspect the history for a given structure. We specifically care about the `foo` directory so we're filtering it down to that directory. The result of that will get applied to a branch new branch called `foo-only`. If you look at the log of the `foo-only` branch you'll see that the only commit is the one that we pushed for the creation fo the `foo` directory and `empty.txt` file. If you had more commits on that directory, you'd expect to see more commits in your log statement.
+We used a `git subtree` command which allows us to inspect the history for a given structure. We specifically care about the `foo` directory so we're filtering it down to that directory. The result of that will get applied to a new branch called `foo-only`. If you look at the log of the `foo-only` branch you'll see that the only commit is the one that we pushed for the creation fo the `foo` directory and `empty.txt` file. If you had more commits on that directory, you'd expect to see more commits in your log statement.
 
 
 **Ok... let's proceed**
